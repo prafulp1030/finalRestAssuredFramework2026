@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "firstname": {
+      "type": "string"
+    },
+    "lastname": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "mobilenumber": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "firstname",
+    "lastname",
+    "city",
+    "mobilenumber"
+  ]
+}
