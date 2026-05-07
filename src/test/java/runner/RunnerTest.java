@@ -13,7 +13,7 @@ import io.cucumber.testng.CucumberOptions.SnippetType;
 		snippets =  SnippetType.UNDERSCORE,
 		plugin =  
 		{		"pretty",
-				"rerun:FailedScreenshot/failedScreenshot.txt",
+				"rerun:FailedScrenarios/failedScenarios.txt",
 				"com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"
 		}
 		
